@@ -1,0 +1,4 @@
+2026-12-30 13:14:08,175 [INFO] Startar analys av C:\Users\Security-automation\logs\test_auth.log
+2026-12-30 13:14:08,528 [INFO] Textrapport skriven till C:\Users\Security-automation\reports\security_report_20261230_131408.txt
+2026-12-30 13:14:08,689 [INFO] HTML-rapport skriven till C:\Users\Security-automation\reports\security_report_20261230_131408.html
+2026-12-30 13:14:08,731 [INFO] Analys klar.

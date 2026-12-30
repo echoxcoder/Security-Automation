@@ -1,0 +1,104 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 2499 >>
+stream
+0.10 0.14 0.20 rg
+0 792 595 50 re f
+1 1 1 rg
+BT /F1 20 Tf 40 812 Td (Säkerhetsrapport) Tj ET
+BT /F1 10 Tf 40 795 Td (Automatiserad logganalys och riskbedömning) Tj ET
+0.2 0.2 0.2 rg
+BT /F1 10 Tf 40 760 Td (Genererad: 2026-12-30 13:57:02) Tj ET
+BT /F1 10 Tf 40 745 Td (Rapport-ID: 693edd76a17b8c49) Tj ET
+0.75 0.22 0.17 rg
+430 745 120 25 re f
+1 1 1 rg
+BT /F1 12 Tf 451.0 753 Td (RISKNIVÅ: HÖG) Tj ET
+0.94 0.95 0.97 rg
+40 670 160 55 re f
+200 670 160 55 re f
+360 670 160 55 re f
+0.4 0.4 0.4 rg
+BT /F1 9 Tf 84.0 710 Td (Totalt loggrader) Tj ET
+BT /F1 9 Tf 226.0 710 Td (Misslyckade inloggningar) Tj ET
+BT /F1 9 Tf 401.8 710 Td (Unika IP-adresser) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 18 Tf 111.0 680 Td (14) Tj ET
+BT /F1 18 Tf 271.0 680 Td (14) Tj ET
+BT /F1 18 Tf 435.5 680 Td (3) Tj ET
+0.10 0.14 0.20 rg
+BT /F1 14 Tf 40 630 Td (Topp-5 IP-adresser) Tj ET
+0.85 0.88 0.92 rg
+40 595 515 20 re f
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 147.5 600 Td (IP-adress) Tj ET
+BT /F1 10 Tf 397.5 600 Td (Antal försök) Tj ET
+0.97 0.97 0.97 rg
+40 575 515 20 re f
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 140.0 580 Td (192.168.1.45) Tj ET
+BT /F1 10 Tf 422.5 580 Td (12) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 147.5 560 Td (10.0.0.12) Tj ET
+BT /F1 10 Tf 425.0 560 Td (1) Tj ET
+0.97 0.97 0.97 rg
+40 535 515 20 re f
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 142.5 540 Td (203.0.113.7) Tj ET
+BT /F1 10 Tf 425.0 540 Td (1) Tj ET
+0.10 0.14 0.20 rg
+BT /F1 14 Tf 40 510 Td (Burst-mönster / Misstänkt brute force) Tj ET
+0.85 0.88 0.92 rg
+40 475 515 20 re f
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 97.5 480 Td (IP-adress) Tj ET
+BT /F1 10 Tf 237.5 480 Td (Antal) Tj ET
+BT /F1 10 Tf 385.0 480 Td (Tidsfönster start) Tj ET
+0.97 0.97 0.97 rg
+40 455 515 20 re f
+0.75 0.22 0.17 rg
+BT /F1 10 Tf 90.0 460 Td (192.168.1.45) Tj ET
+BT /F1 10 Tf 245.0 460 Td (12) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 380.0 460 Td (2026-12-30T10:00:00) Tj ET
+0.10 0.14 0.20 rg
+BT /F1 14 Tf 40 430 Td (Rekommenderade åtgärder) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 50 410 Td (Blockera IP 192.168.1.45 i brandvägg – 12 misslyckade inloggningar inom 5 min) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 50 392 Td (Aktivera kontolåsning efter upprepade misslyckade inloggningar) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 50 374 Td (Granska berörda konton för obehörig åtkomst) Tj ET
+0.1 0.1 0.1 rg
+BT /F1 10 Tf 50 356 Td (Övervaka misslyckade inloggningar – överskrider normalnivå) Tj ET
+0.5 0.5 0.5 rg
+30 30 535 1 re f
+BT /F1 8 Tf 40 15 Td (Genererad av security_analyzer.py – Endast för intern användning) Tj ET
+BT /F1 8 Tf 480 15 Td (Sida 1 av 1) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000338 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2889
+%%EOF

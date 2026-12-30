@@ -1,0 +1,27 @@
+
+2026-12-30T11:47:46Z	PS1	INFO	Startar kontroll av privilegierade konton
+2026-12-30T11:47:46Z	PS1	INFO	Antal medlemmar i Administrators: 2
+2026-12-30T11:47:46Z	PS1	INFO	  Admin: ben\Administrator
+2026-12-30T11:47:46Z	PS1	INFO	  Admin: ben\ben ben
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Inaktivt lokalt konto: Administrator
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Inaktivt lokalt konto: DefaultAccount
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Inaktivt lokalt konto: Guest
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Inaktivt lokalt konto: WDAGUtilityAccount
+2026-12-30T11:47:46Z	PS1	INFO	Kontrollerar brandväggsprofiler
+2026-12-30T11:47:46Z	PS1	INFO	OK: Brandvägg Domain Enabled=True
+2026-12-30T11:47:46Z	PS1	INFO	OK: Brandvägg Private Enabled=True
+2026-12-30T11:47:46Z	PS1	INFO	OK: Brandvägg Public Enabled=True
+2026-12-30T11:47:46Z	PS1	INFO	Kontrollerar granskningspolicy
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Granskningspolicy saknar aktiva kategorier
+2026-12-30T11:47:46Z	PS1	INFO	Kontrollerar körningspolicy
+2026-12-30T11:47:46Z	PS1	INFO	  MachinePolicy: Undefined
+2026-12-30T11:47:46Z	PS1	INFO	  UserPolicy: Undefined
+2026-12-30T11:47:46Z	PS1	INFO	  Process: Bypass
+2026-12-30T11:47:46Z	PS1	INFO	  CurrentUser: RemoteSigned
+2026-12-30T11:47:46Z	PS1	INFO	  LocalMachine: Undefined
+2026-12-30T11:47:46Z	PS1	INFO	Kontrollerar skriptets signatur
+2026-12-30T11:47:46Z	PS1	WARN	VARNING: Ogiltig signatur (NotSigned)
+2026-12-30T11:47:46Z	PS1	INFO	=== Säkerhetsrevision avslutad ===
+2026-12-30T11:47:46Z	PS1	INFO	Antal flaggade avvikelser: 6
+2026-12-30T11:47:46Z	PS1	INFO	Logg: C:\Users\Security-automation\powershell\..\logs\powershell_audit_20261230_124746.log
+2026-12-30T11:47:46Z	PS1	INFO	Rapport: C:\Users\Security-automation\powershell\..\reports\powershell_audit_20261230_124746.txt

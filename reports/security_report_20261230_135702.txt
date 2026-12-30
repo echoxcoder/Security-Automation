@@ -1,0 +1,21 @@
+﻿=== SÄKERHETSRAPPORT ===
+Genererad: 2026-12-30T13:57:02
+Rapport-ID: 030d1ed367aedd37
+Totalt antal loggrader: 14
+Misslyckade inloggningar: 14
+Unika IP-adresser: 3
+Risknivå: HÖG
+
+Topp-5 IP-adresser:
+  192.168.1.45: 12 försök
+  10.0.0.12: 1 försök
+  203.0.113.7: 1 försök
+
+Identifierade burst-mönster (möjlig brute force):
+  192.168.1.45 – 12 försök inom 5 min (start 2026-12-30T10:00:00)
+
+Rekommenderade åtgärder:
+  - Blockera IP 192.168.1.45 i brandvägg – 12 misslyckade inloggningar inom 5 min
+  - Aktivera kontolåsning efter upprepade misslyckade inloggningar
+  - Granska berörda konton för obehörig åtkomst
+  - Övervaka misslyckade inloggningar – överskrider normalnivå

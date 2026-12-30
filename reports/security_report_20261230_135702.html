@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Säkerhetsrapport</title>
+<style>
+  body { font-family: Arial, sans-serif; margin: 2em; color: #222; }
+  h1 { color: #2c3e50; }
+  .risk { display: inline-block; padding: 4px 12px; border-radius: 4px;
+           color: #fff; background: #c0392b; font-weight: bold; }
+  table { border-collapse: collapse; margin-top: 1em; }
+  th, td { border: 1px solid #ccc; padding: 6px 10px; text-align: center; }
+  th { background: #f4f4f4; }
+  .meta { color: #666; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>Säkerhetsrapport</h1>
+<p class="meta">Genererad: 2026-12-30T13:57:02
+ | Rapport-ID: f613218ed74ba2b7</p>
+<p>Risknivå: <span class="risk">HÖG</span></p>
+
+<h2>Sammanfattning</h2>
+<table>
+  <tr><th>Mått</th><th>Värde</th></tr>
+  <tr><td>Totalt antal loggrader</td><td>14</td></tr>
+  <tr><td>Misslyckade inloggningar</td><td>14</td></tr>
+  <tr><td>Unika IP-adresser</td><td>3</td></tr>
+</table>
+
+<h2>Topp-5 IP-adresser</h2>
+<table>
+  <tr><th>IP-adress</th><th>Antal försök</th></tr>
+  <tr><td>192.168.1.45</td><td>12</td></tr><tr><td>10.0.0.12</td><td>1</td></tr><tr><td>203.0.113.7</td><td>1</td></tr>
+</table>
+
+<h2>Burst-mönster (misstänkt brute force)</h2>
+<table>
+  <tr><th>IP-adress</th><th>Antal försök</th><th>Tidsfönster start</th></tr>
+  <tr><td>192.168.1.45</td><td>12</td><td>2026-12-30T10:00:00</td></tr>
+</table>
+
+<h2>Rekommenderade åtgärder</h2>
+<ul>
+  <li>Blockera IP 192.168.1.45 i brandvägg – 12 misslyckade inloggningar inom 5 min</li><li>Aktivera kontolåsning efter upprepade misslyckade inloggningar</li><li>Granska berörda konton för obehörig åtkomst</li><li>Övervaka misslyckade inloggningar – överskrider normalnivå</li>
+</ul>
+</body>
+</html>

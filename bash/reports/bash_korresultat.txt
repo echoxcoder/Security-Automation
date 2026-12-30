@@ -1,0 +1,17 @@
+2026-12-29T23:41:43Z	BASH	INFO	=== Säkerhetsrevision startad ===
+2026-12-29T23:41:43Z	BASH	INFO	Dry-run: true
+2026-12-29T23:41:43Z	BASH	INFO	Startar kontroll av känsliga filrättigheter
+2026-12-29T23:41:43Z	BASH	INFO	INFO: /etc/passwd saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	INFO: /etc/shadow saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	INFO: /etc/sudoers saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	OK: /etc/ssh/sshd_config rättighet=600
+2026-12-29T23:41:43Z	BASH	INFO	Söker efter world-writable filer i /etc och /var
+2026-12-29T23:41:43Z	BASH	WARN	VARNING: World-writable fil: ./test_world_writable
+2026-12-29T23:41:43Z	BASH	INFO	Antal world-writable filer: 1
+2026-12-29T23:41:43Z	BASH	INFO	INFO: /var/log/auth.log saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	INFO: auditd saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	INFO: ss saknas, hoppar över
+2026-12-29T23:41:43Z	BASH	INFO	=== Säkerhetsrevision avslutad ===
+2026-12-29T23:41:43Z	BASH	INFO	Antal flaggade avvikelser: 1
+2026-12-29T23:41:43Z	BASH	INFO	Logg: /c/Users/Security-automation/bash/../logs/bash_audit_20261229_234143.log
+2026-12-29T23:41:43Z	BASH	INFO	Rapport: /c/Users/Security-automation/bash/../reports/bash_audit_20261229_234143.txt
